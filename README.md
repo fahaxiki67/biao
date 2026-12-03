@@ -6,8 +6,7 @@
 
 | 你的电脑 | 建议下载 | 下载包 | 使用说明 | 校验值 |
 | --- | --- | --- | --- | --- |
-| Mac（Apple 芯片），日常使用 | [0.1.46 可用版](https://github.com/fahaxiki67/biao/releases/tag/v0.1.46)（2026-11-20） | [macOS 下载包](https://github.com/fahaxiki67/biao/releases/download/v0.1.46/biaojing-development-0.1.46-macos-arm64.zip) | [Word](https://github.com/fahaxiki67/biao/releases/download/v0.1.46/biaojing-guide-0.1.46.docx) | [SHA256](https://github.com/fahaxiki67/biao/releases/download/v0.1.46/SHA256SUMS.txt) |
-| Mac（Apple 芯片），想先试新功能 | [0.1.48 试用版](https://github.com/fahaxiki67/biao/releases/tag/v0.1.48)（2026-11-22） | [macOS 下载包](https://github.com/fahaxiki67/biao/releases/download/v0.1.48/biaojing-desktop-0.1.48-macos-arm64.zip) | [Word](https://github.com/fahaxiki67/biao/releases/download/v0.1.48/biaojing-guide-0.1.48.docx) | [SHA256](https://github.com/fahaxiki67/biao/releases/download/v0.1.48/SHA256SUMS.txt) |
+| Mac（Apple 芯片） | [0.1.48 可用版](https://github.com/fahaxiki67/biao/releases/tag/v0.1.48)（2026-12-03 转为可用版） | [macOS 下载包](https://github.com/fahaxiki67/biao/releases/download/v0.1.48/biaojing-desktop-0.1.48-macos-arm64.zip) | [Word](https://github.com/fahaxiki67/biao/releases/download/v0.1.48/biaojing-guide-0.1.48.docx) | [SHA256](https://github.com/fahaxiki67/biao/releases/download/v0.1.48/SHA256SUMS.txt) |
 | Windows（64 位） | [0.1.44 Windows 版](https://github.com/fahaxiki67/biao/releases/tag/v0.1.44-windows)（2026-11-19） | [Windows 下载包](https://github.com/fahaxiki67/biao/releases/download/v0.1.44-windows/biaojing-development-0.1.44-windows-amd64.zip) | [Word](https://github.com/fahaxiki67/biao/releases/download/v0.1.44-windows/biaojing-guide-0.1.44-windows.docx) | [SHA256](https://github.com/fahaxiki67/biao/releases/download/v0.1.44-windows/SHA256SUMS.txt) |
 
 - Mac 包只适用于 Apple 芯片（M 系列），不适用于 Intel Mac。Windows 包不能在 Mac 上用。
@@ -20,11 +19,13 @@
 - **Windows**：没有代码签名。首次运行若提示“Windows 已保护你的电脑”，点“更多信息”→“仍要运行”。解压后运行 `biaojing\biaojing.exe`，不需要另装 Python。
 - 不要为此关闭系统整体安全保护。
 
-### 0.1.48 试用版比 0.1.46 多了什么
+### 0.1.48 比 0.1.46 多了什么
 
 - 0.1.47：能读出文字乱码的报价汇总页上的费用名称，金额仍取原文件；读不全或金额有冲突时提示回原图核对。
 - 0.1.48：汇总表文字解码失败且没有独立总价可对照时，保留“无法判断是否读全”的提示，方便回到原页核对。
 - 从 0.1.46 或更早版本升级时，程序会重读旧的报价数据，第一次打开报价页会慢一些。
+- 转为可用版前，用 0.1.46 和 0.1.48 读取三个真实项目的同一份资料，领导报告中各类线索的条数和强弱完全相同。
+- 上一版可用版 [0.1.46](https://github.com/fahaxiki67/biao/releases/tag/v0.1.46) 仍可下载。
 
 ### 怎么确认手上是哪个包
 
@@ -53,7 +54,7 @@ Windows 0.1.44 的下载包在 2026-11-19 前后共上传过五次，同名文�
 
 ## 开发状态
 
-0.1.46（Mac）和 0.1.44（Windows）是可用版，供本人和同事日常使用；程序给出的是需要核实的线索，不是结论。之前的开发预发布版用于受控试用，不代表全部业务流程或检测方法已通过验收。保留已有业务模块、会员机制和待完善功能；正式会员服务尚未全面开通；没有登录、也没有有效授权文件时，受保护的业务入口保持不可用。
+0.1.48（Mac）和 0.1.44（Windows）是可用版，供本人和同事日常使用；程序给出的是需要核实的线索，不是结论。之前的开发预发布版用于受控试用，不代表全部业务流程或检测方法已通过验收。保留已有业务模块、会员机制和待完善功能；正式会员服务尚未全面开通；没有登录、也没有有效授权文件时，受保护的业务入口保持不可用。
 
 PDF 运行依赖为 PDFium、pypdf、pdfplumber 和 PDFminer。公开包保留对应第三方许可与声明。
 
