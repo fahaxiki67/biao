@@ -1,0 +1,50 @@
+name: 使用问题反馈
+description: 标镜使用中遇到的问题或建议
+title: "[反馈] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请不要上传招投标原件、授权文件，或含姓名、电话、身份证号等个人信息的截图。截图请先打码。
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 电脑
+      options:
+        - Mac（Apple 芯片）
+        - Windows 10
+        - Windows 11
+        - 其他
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 版本号
+      description: 程序“更多 → 关于”里显示的版本，例如 0.1.46
+      placeholder: "0.1.46"
+    validations:
+      required: true
+  - type: input
+    id: sha
+    attributes:
+      label: 下载包校验值前 8 位
+      description: 不确定可以不填，见 README“怎么确认手上是哪个包”
+      placeholder: "8f653dce"
+  - type: textarea
+    id: steps
+    attributes:
+      label: 做了哪一步
+      description: 例如：导入资料 → 读取各家报价表 → 点某一家
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 看到的情况和期望的情况
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: 截图或补充（可选）
