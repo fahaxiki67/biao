@@ -7,7 +7,7 @@
 | 你的电脑 | 建议下载 | 下载包 | 使用说明 | 校验值 |
 | --- | --- | --- | --- | --- |
 | Mac（Apple 芯片），日常使用 | [0.1.48 可用版](https://github.com/fahaxiki67/biao/releases/tag/v0.1.48)（2026-12-03 转为可用版） | [macOS 下载包](https://github.com/fahaxiki67/biao/releases/download/v0.1.48/biaojing-desktop-0.1.48-macos-arm64.zip) | [Word](https://github.com/fahaxiki67/biao/releases/download/v0.1.48/biaojing-guide-0.1.48.docx) | [SHA256](https://github.com/fahaxiki67/biao/releases/download/v0.1.48/SHA256SUMS.txt) |
-| Mac（Apple 芯片），想先试新功能 | [0.1.49 试用版](https://github.com/fahaxiki67/biao/releases/tag/v0.1.49)（2026-12-03） | [macOS 下载包](https://github.com/fahaxiki67/biao/releases/download/v0.1.49/biaojing-desktop-0.1.49-macos-arm64.zip) | [Word](https://github.com/fahaxiki67/biao/releases/download/v0.1.49/biaojing-guide-0.1.49.docx) | [SHA256](https://github.com/fahaxiki67/biao/releases/download/v0.1.49/SHA256SUMS.txt) |
+| Mac（Apple 芯片），想先试新功能 | [0.1.50 试用版](https://github.com/fahaxiki67/biao/releases/tag/v0.1.50)（2026-12-03） | [macOS 下载包](https://github.com/fahaxiki67/biao/releases/download/v0.1.50/biaojing-desktop-0.1.50-macos-arm64.zip) | [Word](https://github.com/fahaxiki67/biao/releases/download/v0.1.50/biaojing-guide-0.1.50.docx) | [SHA256](https://github.com/fahaxiki67/biao/releases/download/v0.1.50/SHA256SUMS.txt) |
 | Windows（64 位） | [0.1.44 Windows 版](https://github.com/fahaxiki67/biao/releases/tag/v0.1.44-windows)（2026-11-19） | [Windows 下载包](https://github.com/fahaxiki67/biao/releases/download/v0.1.44-windows/biaojing-development-0.1.44-windows-amd64.zip) | [Word](https://github.com/fahaxiki67/biao/releases/download/v0.1.44-windows/biaojing-guide-0.1.44-windows.docx) | [SHA256](https://github.com/fahaxiki67/biao/releases/download/v0.1.44-windows/SHA256SUMS.txt) |
 
 - Mac 包只适用于 Apple 芯片（M 系列），不适用于 Intel Mac。Windows 包不能在 Mac 上用。
@@ -20,7 +20,13 @@
 - **Windows**：没有代码签名。首次运行若提示“Windows 已保护你的电脑”，点“更多信息”→“仍要运行”。解压后运行 `biaojing\biaojing.exe`，不需要另装 Python。
 - 不要为此关闭系统整体安全保护。
 
-### 0.1.49 试用版比 0.1.48 多了什么
+### 0.1.50 试用版比 0.1.49 多了什么
+
+- 领导报告生成更快：每份投标 PDF 的文件属性读一次后记住，再次生成不用重读。165 份投标文件的真实项目实测，再次生成由约 5.0 秒降到约 3.6 秒，报告内容不变。
+- 原图页打开更稳：很大的扫描版 PDF 第一次打开某页超过 10 秒时，自动再试一次。
+- 上一个试用版 [0.1.49](https://github.com/fahaxiki67/biao/releases/tag/v0.1.49) 仍可下载。
+
+### 0.1.49 比 0.1.48 多了什么
 
 - 新线索“文件标识码相同”：同一标段两家投标人的 PDF 文件编号（生成文件时写入、另存通常不变）相同，说明出自同一个原始 PDF，列为较强；本标段每家都相同或招标方文件也是这个编号时降为较弱。
 - 检查完成后，页面每次刷新要下载的数据明显减少（20 份合成文件实测约 26 MB 降到约 7 MB）。
@@ -43,6 +49,7 @@
 | macOS（Apple 芯片） | v0.1.47 | `biaojing-desktop-0.1.47-macos-arm64.zip` | `00188a86938077d6…` | 同上 |
 | macOS（Apple 芯片） | v0.1.48 | `biaojing-desktop-0.1.48-macos-arm64.zip` | `8e4db5c1d9ebae5b…` | 同上 |
 | macOS（Apple 芯片） | v0.1.49 | `biaojing-desktop-0.1.49-macos-arm64.zip` | `d9a721addc7d6ed2…` | 同上 |
+| macOS（Apple 芯片） | v0.1.50 | `biaojing-desktop-0.1.50-macos-arm64.zip` | `bf8fd7ab5c2a2604…` | 同上 |
 | Windows（64 位） | v0.1.44-windows | `biaojing-development-0.1.44-windows-amd64.zip` | `87437bb51389d02c…` | 无代码签名 |
 
 Windows 0.1.44 的下载包在 2026-11-19 前后共上传过五次，同名文件内容不同；只有校验值为 `87437bb5…` 的是第五次（当前）版本，带单页重新识别、PDF 续读和本页 OCR。之前下载的包请按此核对，不一致就重新下载。今后安装包有任何改动都换新版本号、新标签发布，不再在原标签下替换附件。
