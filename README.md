@@ -6,7 +6,8 @@
 
 | 你的电脑 | 建议下载 | 下载包 | 使用说明 | 校验值 |
 | --- | --- | --- | --- | --- |
-| Mac（Apple 芯片） | [0.1.50 可用版](https://github.com/fahaxiki67/biao/releases/tag/v0.1.50)（2026-12-04 转为可用版） | [macOS 下载包](https://github.com/fahaxiki67/biao/releases/download/v0.1.50/biaojing-desktop-0.1.50-macos-arm64.zip) | [Word](https://github.com/fahaxiki67/biao/releases/download/v0.1.50/biaojing-guide-0.1.50.docx) | [SHA256](https://github.com/fahaxiki67/biao/releases/download/v0.1.50/SHA256SUMS.txt) |
+| Mac（Apple 芯片），日常使用 | [0.1.50 可用版](https://github.com/fahaxiki67/biao/releases/tag/v0.1.50)（2026-12-04 转为可用版） | [macOS 下载包](https://github.com/fahaxiki67/biao/releases/download/v0.1.50/biaojing-desktop-0.1.50-macos-arm64.zip) | [Word](https://github.com/fahaxiki67/biao/releases/download/v0.1.50/biaojing-guide-0.1.50.docx) | [SHA256](https://github.com/fahaxiki67/biao/releases/download/v0.1.50/SHA256SUMS.txt) |
+| Mac（Apple 芯片），想先试新功能 | [0.1.51 试用版](https://github.com/fahaxiki67/biao/releases/tag/v0.1.51)（2026-12-05） | [macOS 下载包](https://github.com/fahaxiki67/biao/releases/download/v0.1.51/biaojing-desktop-0.1.51-macos-arm64.zip) | [Word](https://github.com/fahaxiki67/biao/releases/download/v0.1.51/biaojing-guide-0.1.51.docx) | [SHA256](https://github.com/fahaxiki67/biao/releases/download/v0.1.51/SHA256SUMS.txt) |
 | Windows（64 位） | [0.1.44 Windows 版](https://github.com/fahaxiki67/biao/releases/tag/v0.1.44-windows)（2026-11-19） | [Windows 下载包](https://github.com/fahaxiki67/biao/releases/download/v0.1.44-windows/biaojing-development-0.1.44-windows-amd64.zip) | [Word](https://github.com/fahaxiki67/biao/releases/download/v0.1.44-windows/biaojing-guide-0.1.44-windows.docx) | [SHA256](https://github.com/fahaxiki67/biao/releases/download/v0.1.44-windows/SHA256SUMS.txt) |
 
 - Mac 包只适用于 Apple 芯片（M 系列），不适用于 Intel Mac。Windows 包不能在 Mac 上用。
@@ -18,6 +19,13 @@
 - **Mac**：只有临时签名（ad hoc），没有 Apple Developer ID 签名，未经公证。首次打开受 macOS 限制时，到“系统设置 → 隐私与安全性”点“仍要打开”。
 - **Windows**：没有代码签名。首次运行若提示“Windows 已保护你的电脑”，点“更多信息”→“仍要运行”。解压后运行 `biaojing\biaojing.exe`，不需要另装 Python。
 - 不要为此关闭系统整体安全保护。
+
+### 0.1.51 试用版比 0.1.50 多了什么
+
+- 用两个已有人工核查结论的真实项目逐项对照：项目一人工检查报告列出的 8 项全部检出（改前 6 项）；项目二审计底稿列出、程序有对应检查的 9 项检出 7 项，线索由 31 条减为 25 条（去掉 5 条重复、1 条误报）。
+- 补上漏报：一家投标函写着另一家的统一社会信用代码；竞争性谈判“谈判要点比对表”的金额与开标记录不一致。
+- 减少误报：电话、账号写在业绩合同发包人、保函银行等另一家公司名下时降为较弱；主管部门咨询电话、网站页脚地址列为公共信息。
+- 另外三个真实项目各类线索的条数和强弱与改前相同，只有 1 条网站页脚地址改为单列的较弱说明。
 
 ### 0.1.50 比 0.1.49 多了什么
 
@@ -49,6 +57,7 @@
 | macOS（Apple 芯片） | v0.1.48 | `biaojing-desktop-0.1.48-macos-arm64.zip` | `8e4db5c1d9ebae5b…` | 同上 |
 | macOS（Apple 芯片） | v0.1.49 | `biaojing-desktop-0.1.49-macos-arm64.zip` | `d9a721addc7d6ed2…` | 同上 |
 | macOS（Apple 芯片） | v0.1.50 | `biaojing-desktop-0.1.50-macos-arm64.zip` | `bf8fd7ab5c2a2604…` | 同上 |
+| macOS（Apple 芯片） | v0.1.51 | `biaojing-desktop-0.1.51-macos-arm64.zip` | `df291a4fdf4336d1…` | 同上 |
 | Windows（64 位） | v0.1.44-windows | `biaojing-development-0.1.44-windows-amd64.zip` | `87437bb51389d02c…` | 无代码签名 |
 
 Windows 0.1.44 的下载包在 2026-11-19 前后共上传过五次，同名文件内容不同；只有校验值为 `87437bb5…` 的是第五次（当前）版本，带单页重新识别、PDF 续读和本页 OCR。之前下载的包请按此核对，不一致就重新下载。今后安装包有任何改动都换新版本号、新标签发布，不再在原标签下替换附件。
